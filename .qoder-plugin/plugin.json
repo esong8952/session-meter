@@ -1,0 +1,8 @@
+{
+  "name": "session-meter",
+  "displayName": "会话仪表盘",
+  "version": "0.1.1",
+  "description": "在对话卡片或右侧面板中实时查看本会话耗时、积分消耗与输出吞吐量。",
+  "author": { "name": "xiniuyiliao" },
+  "keywords": ["qoder-plugin", "session", "metrics", "credits", "throughput"]
+}
